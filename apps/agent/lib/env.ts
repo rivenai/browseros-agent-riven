@@ -7,6 +7,10 @@ const EnvSchema = z.object({
   VITE_PUBLIC_SENTRY_DSN: z.string().optional(),
   VITE_PUBLIC_BROWSEROS_API: z.string().optional(),
   VITE_PUBLIC_KIMI_LAUNCH: z.string().optional(),
+  // Riven-specific: BYOK toggle. When 'false' (default), all AI traffic is
+  // routed through api.rivenai.io. When 'true', user-supplied provider keys
+  // are accepted. Corresponds to relay-browser RELAY_BYOK_ENABLED flag.
+  VITE_PUBLIC_RELAY_BYOK_ENABLED: z.string().optional(),
   PROD: z.boolean(),
 })
 
